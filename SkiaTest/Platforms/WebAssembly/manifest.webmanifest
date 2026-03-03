@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "SkiaTest",
+  "display": "standalone",
+  "name": "SkiaTest",
+  "short_name": "SkiaTest",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
